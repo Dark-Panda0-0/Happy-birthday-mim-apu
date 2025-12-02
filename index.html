@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Petemoss&family=Roboto:wght@100;300;400;700&family=Shantell+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Hearts & Sparkles -->
+<div id="hearts-container"></div>
+<div id="sparkle-container"></div>
+
+<!-- Loading Screen -->
+<div id="loading-screen">
+    <div class="loader-heart">❤️</div>
+    <p>Preparing your surprise...</p>
+</div>
+
+<!-- Background Music -->
+<audio id="bg-music" loop autoplay>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<!-- Gift Box -->
+<div id="gift-box">
+    <img src="gift.png" alt="Gift" class="gift-img">
+    <p>Tap to open 🎁</p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="envelope">
+        <div class="envelope-lid"></div>
+        <div class="envelope-lid envelope-lid-secondary"></div>
+        <div class="card-wrapper">
+            <div class="card">
+                <div class="card-cover">
+                    <div class="card-side card-side-primary">
+                        <h1 class="card-title">
+                            <span class="card-title-secondary">Happy</span>
+                            <span class="card-title-main">Birthday<span class="card-title-apostrophe">❤️</span>
+                            <span class="card-title-secondary">Mim Apu </span>
+                        </h1>
+                    </div>
+                    <div class="card-side card-side-secondary"></div>
+                </div>
+
+                <div class="card-body">
+                    <p>মিমাপু💌</p>
+                    <p>অনেক গুলো দোয়া তোমার জন্য।   আল্লাহ তোমাকে নেক হায়াত দিক এইটাই চাওয়া। বয়স যতই বাড়ুক তুমি সবসময় এমন থাকবে ঠিক আছে? এইরকম হাসি খুশি প্রাণবন্ত। 🤗 হাসতে হাসতে গড়াগড়ি খাওয়ার দিন হাজার বার আসুক তোমার জীবনে আর তোমার মাধ্যমে আমাদের/আমার জীবনে। তোমার সাথে দেখা হওয়া উপন্যাসের হঠাৎ খুজে পাওয়া কাঙ্খিত চরিত্রের মতন।ঠিক যেমন এমন কাউকেই খুজছিলাম আমি এযাবৎকাল। ভালো গুণ সামনে বলতে হয়না নাকি কিন্তু তোমার ভালো গুণ ছাড়া বলার মতন তো কিছু খুজেই পাইনা।</p>
+
+                    <button class="flip-btn" onclick="flipToPage2()">Next Page ➜</button>
+                </div>
+
+                <div class="card-page-2">
+                    <div class="page2-content">
+                        <h3></h3>
+                        <p> নিজের জন্য যতটুকু চাই তোমার জন্য তার থেকেও বেশি চাই আল্লাহ তোমাকে সব দিক থেকে অনেক বেশি দিক,যা যা গিয়েছে হারিয়েছে তার দ্বিগুণ মাশুল হিসেবে....  
+সফলতা তোমার দুহাত ভরে থাকুক। যেভাবে কষ্ট পরিশ্রম করো আল্লাহ তোমাকে তার অনেক বেশি গুন বাড়িয়ে দিবেন জানোতো? বড় বোন রা যে দ্বিতীয় মা হয় তোমাকে না দেখলে বুঝতাম না। কখনো মনেই হয়নি শিরা ধমনীতে রক্তের তথাকথিত কোনো সংযোগ নেই। তথাকথিত বলার কারণ, সব সম্পর্কে পরিচয়ে বংশগতি তত্ত্ব লাগেনা আমার মতে তা ছাড়াও কিছু মানুষ অনেক বেশি আপন হতে পারে। সবসময় বিপদে এইভাবে ছায়া দেওয়ার জন্য ধন্যবাদ দিবোনা মোটেই!! এত বড় জিনিস দেয়া যাবেনা। তার থেকেও অনেক বড় জিনিস তোমাকে দিতে চাই। শুধু দোয়াতে রাইখো। 💙 উপসাংহার... তুমি সব থেকে ভালো এভাবেই ভালো মেয়ে হয়ে থেকো আজীবন। শুভ জন্মদিন ভালো মেয়ে👑🤍
+
+আর নতুন কর্মজীবন শুরু করার জন্য শুভকামনা।🦋 এখন বিয়ে করে দাওয়াত দেন জলদি😏 যদিও বরিশাল ছাড়া আর কোথাও বিয়ে করলে যাবোনা কিন্তু😒 
+
+
+                                   ইতি,🤍🦋</p>
+
+                        <button class="flip-btn" onclick="flipToPage1()">‹ Back</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="heart-seal"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
